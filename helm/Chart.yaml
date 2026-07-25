@@ -1,0 +1,6 @@
+apiVersion: v2
+name: java-17-maven-project
+description: DevPilot generated chart
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
