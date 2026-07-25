@@ -1,0 +1,7 @@
+replicaCount: 1
+image:
+  repository: java-17-maven-project
+  tag: latest
+service:
+  type: ClusterIP
+  port: 80
