@@ -1,0 +1,16 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: java-17-maven-project
+spec:
+  rules:
+    - host: java-17-maven-project.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: java-17-maven-project
+                port:
+                  number: {{ .Values.service.port }}
