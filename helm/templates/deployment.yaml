@@ -15,5 +15,3 @@ spec:
       containers:
         - name: java-17-maven-project
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
-          ports:
-            - containerPort: 80
